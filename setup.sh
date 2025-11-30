@@ -1,17 +1,7 @@
 #!/usr/bin/env bash
-# =====================================================================
-#  AMJ Stack Installer
-#  Instalasi:
-#    - MariaDB
-#    - PowerDNS (gmysql backend)
-#    - OpenLiteSpeed
-#    - PowerAdmin
-#    - Squid + Lightsquid
-#    - Fail2Ban
-#  Target OS: Ubuntu 22.04+
-# =====================================================================
 
-set -e  # stop kalau ada error
+
+set -e  
 
 # -------------------------------
 # KONFIGURASI YANG BISA DIUBAH
